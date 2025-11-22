@@ -1,0 +1,9 @@
+body{
+    text-align: center;
+    padding: 70px;
+    background-color: #f7f7ff;
+}
+section{
+    display: inline-block;
+    padding: 48px;
+}
